@@ -5,6 +5,8 @@ sudo update-alternatives --install /usr/bin/x-terminal-emulator x-terminal-emula
 #sudo update-alternatives --config x-terminal-emulator  # This one needs a manual input "manual mode"
 sudo update-alternatives --set x-terminal-emulator /usr/bin/alacritty
 
+echo "Alacritty.desktop" > ~/.config/xdg-terminals.list
+
 # Config file
 mkdir -p ~/.config/alacritty
 current_dir=$PWD
